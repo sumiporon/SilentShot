@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">無音スクショ</string>
+    <string name="service_label">無音スクショ（画面ボタン）</string>
+    <string name="service_description">画面に浮かぶボタンをタップして、音や振動なしでスクリーンショットを撮影します。</string>
+</resources>
